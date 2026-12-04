@@ -1,5 +1,5 @@
 {
-"frei_gesamt": 468,
+"frei_gesamt": 472,
 "jobs": {
 "??|??|gleich|glatt": [
 "SG-AA90",
@@ -249,6 +249,7 @@
 "SG-Z555"
 ],
 "?|??|keine|keine": [
+"SG-F88",
 "SG-H36",
 "SG-I37",
 "SG-I40",
@@ -290,11 +291,13 @@
 "A?|?|keine|keine": [],
 "B?|?|keine|keine": [
 "SG-BS6",
+"SG-BS7",
 "SG-BW3",
 "SG-BW4"
 ],
 "C?|?|keine|keine": [
-"SG-CG4"
+"SG-CG4",
+"SG-CW6"
 ],
 "D?|?|keine|keine": [
 "SG-DH9",
@@ -488,6 +491,7 @@
 "X?|?|keine|keine": [
 "SG-XC7",
 "SG-XI5",
+"SG-XO7",
 "SG-XU6",
 "SG-XV5",
 "SG-XW5"
@@ -556,12 +560,12 @@
 },
 "letzte_aenderung": {
 "neu": [
-"SG-GG40",
-"SG-NA9",
-"SG-PI3",
-"SG-ZZ88"
+"SG-BS7",
+"SG-CW6",
+"SG-F88",
+"SG-XO7"
 ],
 "weg": []
 },
-"zeit": "2026-12-04 06:07:45"
+"zeit": "2026-12-04 06:09:41"
 }
