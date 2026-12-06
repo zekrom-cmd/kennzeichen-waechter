@@ -1,5 +1,5 @@
 {
-"frei_gesamt": 471,
+"frei_gesamt": 470,
 "jobs": {
 "??|??|gleich|glatt": [
 "SG-AA90",
@@ -354,9 +354,7 @@
 "JS|??|keine|glatt": [],
 "JS|??|keine|schnaps": [],
 "JS|?|keine|keine": [],
-"K?|?|keine|keine": [
-"SG-KI8"
-],
+"K?|?|keine|keine": [],
 "L?|?|keine|keine": [],
 "M?|?|keine|keine": [],
 "N?|?|keine|keine": [
@@ -560,8 +558,8 @@
 "letzte_aenderung": {
 "neu": [],
 "weg": [
-"SG-X21"
+"SG-KI8"
 ]
 },
-"zeit": "2026-12-06 14:06:22"
+"zeit": "2026-12-06 16:42:53"
 }
