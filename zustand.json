@@ -1,5 +1,5 @@
 {
-"frei_gesamt": 467,
+"frei_gesamt": 466,
 "jobs": {
 "??|??|gleich|glatt": [
 "SG-AA90",
@@ -239,7 +239,6 @@
 "?|???|keine|glatt": [
 "SG-J900",
 "SG-L700",
-"SG-N100",
 "SG-Q300",
 "SG-Q500",
 "SG-Y600"
@@ -556,8 +555,8 @@
 "letzte_aenderung": {
 "neu": [],
 "weg": [
-"SG-QA5"
+"SG-N100"
 ]
 },
-"zeit": "2026-12-08 08:10:38"
+"zeit": "2026-12-08 09:42:58"
 }
