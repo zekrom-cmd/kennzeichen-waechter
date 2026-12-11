@@ -1,5 +1,5 @@
 {
-"frei_gesamt": 469,
+"frei_gesamt": 467,
 "jobs": {
 "??|??|gleich|glatt": [
 "SG-AA90",
@@ -447,8 +447,6 @@
 "SG-UZ8"
 ],
 "V?|?|keine|keine": [
-"SG-VM7",
-"SG-VM9",
 "SG-VN4",
 "SG-VT3",
 "SG-VU3",
@@ -557,15 +555,11 @@
 ]
 },
 "letzte_aenderung": {
-"neu": [
-"SG-NF9",
-"SG-NO6",
-"SG-QS9",
-"SG-TO9",
+"neu": [],
+"weg": [
 "SG-VM7",
 "SG-VM9"
-],
-"weg": []
+]
 },
-"zeit": "2026-12-11 05:58:35"
+"zeit": "2026-12-11 07:47:44"
 }
