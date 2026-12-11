@@ -57,7 +57,9 @@ JOBS = (
 # Bewusst nicht: AB 44 / AB 30 / AA 47 - davon ist noch die Haelfte frei, das waeren
 # pro Lauf ueber 1000 Suchen bei einem Portal, das nur ~1 Suche pro Sekunde schafft.
 PORTAL = "https://kfz-egov.regioit.de/wkz/?LICENSEIDENTIFIER=solingen_stadt"
-PORTAL_STOERUNG = ("Datenbank-Problem", "aktuell nicht genutzt", "Wartung")
+# "Verbindung fehlgeschlagen" = Portal antwortet gar nicht (TLS-/Timeout, z. B. 11.12.26 stundenlang) -
+# auch das ist eine Stoerung bei regio iT, kein Fehler des Waechters (sonst eine Fehler-Mail pro Lauf).
+PORTAL_STOERUNG = ("Datenbank-Problem", "aktuell nicht genutzt", "Wartung", "Verbindung fehlgeschlagen")
 ZUSTAND = os.path.join(os.path.dirname(os.path.abspath(__file__)), "zustand.json")
 
 
